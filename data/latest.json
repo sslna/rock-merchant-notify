@@ -1,7 +1,7 @@
 {
   "source": "onebiji_html",
   "source_url": "https://www.onebiji.com/hykb_tools/comm/lkwgmerchant/preview.php?id=1&immgj=0",
-  "fetched_at": "2026-11-29T12:07:04.920697+08:00",
+  "fetched_at": "2026-11-30T12:31:04.699574+08:00",
   "slot": {
     "index": 2,
     "label": "12:00-16:00",
@@ -11,13 +11,13 @@
   "items": [
     {
       "slot": 1,
-      "name": "好战球",
-      "price_text": "3000",
-      "price_value": 3000,
+      "name": "黄石榴石",
+      "price_text": "1000",
+      "price_value": 1000,
       "limit_text": "限购100",
       "limit_value": 100,
-      "end_timestamp": 1795968000,
-      "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/7/79/kdfs6bmfy54gk7ak70arjxug91zv1z5.png/100px-Img_lumangqiu.png"
+      "end_timestamp": 1796025600,
+      "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/f/f3/c5x5f0lgk33ly801m8w1n9aod8ny4sh.png/100px-100683.png"
     },
     {
       "slot": 2,
@@ -26,7 +26,7 @@
       "price_value": 1000,
       "limit_text": "限购100",
       "limit_value": 100,
-      "end_timestamp": 1795939200,
+      "end_timestamp": 1796025600,
       "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/9/9c/s7ej54xr4magmv0h0zag15jah6avwlc.png/100px-100682.png"
     }
   ]
