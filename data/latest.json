@@ -1,7 +1,7 @@
 {
   "source": "onebiji_html",
   "source_url": "https://www.onebiji.com/hykb_tools/comm/lkwgmerchant/preview.php?id=1&immgj=0",
-  "fetched_at": "2026-12-05T12:44:06.717878+08:00",
+  "fetched_at": "2026-12-06T12:17:59.838440+08:00",
   "slot": {
     "index": 2,
     "label": "12:00-16:00",
@@ -16,8 +16,18 @@
       "price_value": 3000,
       "limit_text": "限购100",
       "limit_value": 100,
-      "end_timestamp": 1796486400,
+      "end_timestamp": 1796572800,
       "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/d/d5/i0k2vx3nsjzsbbpfzfbwf3dlin3ixn0.png/100px-Img_guangheqiu.png"
+    },
+    {
+      "slot": 2,
+      "name": "魔力果",
+      "price_text": "6000",
+      "price_value": 6000,
+      "limit_text": "限购20",
+      "limit_value": 20,
+      "end_timestamp": 1796544000,
+      "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/c/c6/5qe6rcdtfxe1gsrvgj3lrn033athx9p.png/100px-100668.png"
     }
   ]
 }
