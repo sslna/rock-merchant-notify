@@ -1,7 +1,7 @@
 {
   "source": "onebiji_html",
   "source_url": "https://www.onebiji.com/hykb_tools/comm/lkwgmerchant/preview.php?id=1&immgj=0",
-  "fetched_at": "2026-12-24T11:42:52.552645+08:00",
+  "fetched_at": "2026-12-25T11:23:38.497824+08:00",
   "slot": {
     "index": 1,
     "label": "08:00-12:00",
@@ -11,23 +11,53 @@
   "items": [
     {
       "slot": 1,
-      "name": "神奇的蛋",
-      "price_text": "36000",
-      "price_value": 36000,
-      "limit_text": "限购5",
-      "limit_value": 5,
-      "end_timestamp": 1798084800,
-      "image_url": "//img.71acg.net/whd~hykb/comm/hd_admin_upload_2982_5390e1a946446e64d929ad89a3ad3eed.png"
+      "name": "蓝晶碧玺",
+      "price_text": "1000",
+      "price_value": 1000,
+      "limit_text": "限购100",
+      "limit_value": 100,
+      "end_timestamp": 1798171200,
+      "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/c/c5/k8wzdzechd88qs9bxuvcnyg0pv4tzl4.png/100px-100681.png"
     },
     {
       "slot": 2,
-      "name": "幻系粉尘",
-      "price_text": "500",
-      "price_value": 500,
+      "name": "好战球",
+      "price_text": "3000",
+      "price_value": 3000,
       "limit_text": "限购100",
       "limit_value": 100,
-      "end_timestamp": 1798084800,
-      "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/2/24/sgt0lc5llwfvlcmjhr1awhwq6st35fj.png/100px-100139.png"
+      "end_timestamp": 1798214400,
+      "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/7/79/kdfs6bmfy54gk7ak70arjxug91zv1z5.png/100px-Img_lumangqiu.png"
+    },
+    {
+      "slot": 3,
+      "name": "网兜球",
+      "price_text": "3000",
+      "price_value": 3000,
+      "limit_text": "限购100",
+      "limit_value": 100,
+      "end_timestamp": 1798214400,
+      "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/4/4b/60uvwzet0brdqlhtoa89domccpbo4hr.png/100px-Img_wangdiuqiu.png"
+    },
+    {
+      "slot": 4,
+      "name": "火系血脉秘药",
+      "price_text": "16w",
+      "price_value": 160000,
+      "limit_text": "限购3",
+      "limit_value": 3,
+      "end_timestamp": 1798171200,
+      "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/5/58/qcen9i07u68symzdrga5qcli2wq6ws3.png/100px-Xuemai_huo.png"
+    },
+    {
+      "slot": 5,
+      "name": "魔力果",
+      "price_text": "6000",
+      "price_value": 6000,
+      "limit_text": "限购20",
+      "limit_value": 20,
+      "end_timestamp": 1798171200,
+      "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/c/c6/5qe6rcdtfxe1gsrvgj3lrn033athx9p.png/100px-100668.png"
     }
   ]
 }
